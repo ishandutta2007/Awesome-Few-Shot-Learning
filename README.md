@@ -1,6 +1,14 @@
 # Awesome-Few-Shot-Learning
 
 ![Banner](./assets/banner.svg)
+
+<div align="center">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+
+</div>
+
+<!-- SEO: Few-Shot Learning, FSL, AI, Meta-Learning, Zero-Shot, In-Context Learning, Machine Learning, Deep Learning, Prototypical Networks -->
+
 ## 🧠 Few-Shot Learning (FSL) in AI: History, Progression, Variants, & Applications
 
 **Few-Shot Learning (FSL)** is a foundational machine learning subfield and data-efficiency paradigm designed to train artificial intelligence models to generalize and accurately recognize novel concepts from only a tiny handful of available training examples (typically 1 to 5 samples per class) [INDEX: 11]. In standard deep learning architectures, networks optimize parameters via massive data saturation, requiring thousands of annotated, labeled samples to establish stable decision boundaries. When data is scarce, expensive, or bound by strict privacy restrictions, dense models suffer from catastrophic overfitting, memorizing localized noise instead of universal features. 
