@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%" height="200">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#833ab4;stop-opacity:1">
+        <animate attributeName="stop-color" values="#833ab4; #fd1d1d; #fcb045; #833ab4" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" style="stop-color:#fcb045;stop-opacity:1">
+        <animate attributeName="stop-color" values="#fcb045; #833ab4; #fd1d1d; #fcb045" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grad1)" rx="15" ry="15" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">
+    Awesome Few-Shot Learning 🚀
+  </text>
+  <text x="50%" y="75%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#f0f0f0">
+    A Curated Resource Guide
+  </text>
+</svg>

@@ -1,5 +1,7 @@
 # Awesome-Few-Shot-Learning
-## Few-Shot Learning (FSL) in AI: History, Progression, Variants, & Applications
+
+![Banner](./assets/banner.svg)
+## 🧠 Few-Shot Learning (FSL) in AI: History, Progression, Variants, & Applications
 
 **Few-Shot Learning (FSL)** is a foundational machine learning subfield and data-efficiency paradigm designed to train artificial intelligence models to generalize and accurately recognize novel concepts from only a tiny handful of available training examples (typically 1 to 5 samples per class) [INDEX: 11]. In standard deep learning architectures, networks optimize parameters via massive data saturation, requiring thousands of annotated, labeled samples to establish stable decision boundaries. When data is scarce, expensive, or bound by strict privacy restrictions, dense models suffer from catastrophic overfitting, memorizing localized noise instead of universal features. 
 
@@ -7,7 +9,7 @@ Few-Shot Learning solves this crisis by leveraging prior knowledge. By feeding t
 
 ---
 
-## 1. The Macro Chronological Evolution
+## ⏳ 1. The Macro Chronological Evolution
 
 The technical framework governing low-data generalization has transitioned from traditional hand-crafted parameter initializations to metric distance spaces, optimization meta-learners, and modern in-context token foundation loops.
 
@@ -26,7 +28,7 @@ flowchart LR
 
 ---
 
-## 2. Core Functional & Algorithmic Task Variants
+## ⚙️ 2. Core Functional & Algorithmic Task Variants
 
 Few-Shot Learning frameworks are strictly categorized based on the underlying mathematical strategy used to adapt the representation space to novel data tokens.
 
@@ -39,7 +41,7 @@ Few-Shot Learning frameworks are strictly categorized based on the underlying ma
 
 ---
 
-## 3. The Episodic Training Framework Matrix
+## 📦 3. The Episodic Training Framework Matrix
 
 To prevent models from overfitting during meta-learning, the infrastructure replaces traditional flat data loops with strict, task-based **Episodic Training** passes.
 
@@ -64,7 +66,7 @@ flowchart TB
 
 ---
 
-## 4. Production Engineering Challenges & Hardware Solutions
+## 🏭 4. Production Engineering Challenges & Hardware Solutions
 
 Deploying few-shot architectures across high-throughput commercial enterprise cloud configurations introduces intense memory bus and context constraints.
 
@@ -75,7 +77,7 @@ Deploying few-shot architectures across high-throughput commercial enterprise cl
 
 ---
 
-## 5. Frontier Real-World AI Industrial Applications
+## 🚀 5. Frontier Real-World AI Industrial Applications
 
 | Application | Description | Year | First Paper Link |
 | :--- | :--- | :--- | :--- |
@@ -85,7 +87,7 @@ Deploying few-shot architectures across high-throughput commercial enterprise cl
 
 ---
 
-## References
+## 📚 References
 1. Fe-Fei, L., Fergus, R., & Perona, P. (2006). One-shot learning of object categories. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 28(4), 594-611.
 2. Vinyals, O., et al. (2016). Matching networks for one shot learning. *Advances in Neural Information Processing Systems (NeurIPS)*, 29.
 3. Finn, C., Abbeel, P., & Levine, S. (2017). Model-agnostic meta-learning for fast adaptation of deep networks. *International Conference on Machine Learning (ICML)*, 1126-1135.
